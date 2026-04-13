@@ -2,6 +2,15 @@ import { useState } from 'react'
 
 const projects = [
   {
+    title: 'Credit Card Fraud Analytics Pipeline',
+    description:
+      'Production-grade ELT pipeline on AWS processing 1.85M credit card transactions end-to-end. Medallion architecture (Bronze → Silver → Gold) using PySpark on AWS Glue, Athena SQL analytics, CloudWatch monitoring, and CloudFormation IaC. Detects fraud anomalies (0.52% fraud rate) and serves live dashboards on Streamlit and Tableau Public.',
+    tags: ['AWS', 'PySpark', 'Python', 'Glue', 'Athena', 'Streamlit', 'Tableau', 'CloudFormation'],
+    category: ['Analytics', 'Data Eng'],
+    github: 'https://github.com/clindoe/credit-card-transaction-analytics',
+    live: 'https://credit-card-transaction-analytics.streamlit.app/',
+  },
+  {
     title: 'Vehicle Image Classifier',
     description:
       'CNN-based image classifier achieving 99.05% test accuracy across 7 vehicle categories using MobileNetV2 transfer learning on a 5,600-image dataset. Exposed predictions through a REST API with an interactive Streamlit dashboard.',
@@ -48,7 +57,7 @@ const projects = [
   },
 ]
 
-const filters = ['All', 'ML', 'Full-Stack', 'Analytics']
+const filters = ['All', 'ML', 'Full-Stack', 'Analytics', 'Data Eng']
 
 export default function Projects() {
   const [active, setActive] = useState('All')
